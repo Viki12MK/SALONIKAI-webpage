@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lumé Beauty Lounge — a luxury beauty salon offering hair styling, coloring, makeup, facials, nails, spa treatments and more. Book your appointment today." />
+  <meta name="keywords" content="beauty salon, luxury spa, hair styling, makeup, facials, nails, Lumé Beauty Lounge" />
+  <meta name="author" content="Lumé Beauty Lounge" />
+  <meta name="theme-color" content="#D4A373" />
+
+  <!-- Open Graph / SEO -->
+  <meta property="og:title" content="Lumé Beauty Lounge — Luxury Beauty Salon" />
+  <meta property="og:description" content="Elegant, luxurious beauty & spa services. Book your appointment today." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/logo.png" />
+
+  <title>Lumé Beauty Lounge — Luxury Beauty Salon &amp; Spa</title>
+
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===================== Loading Animation ===================== -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader__ring"></div>
+    <span class="loader__brand">Lumé</span>
+  </div>
+
+  <!-- ===================== Sticky Navigation ===================== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#home" class="nav__logo" aria-label="Lumé Beauty Lounge home">
+        <img src="assets/images/logo.png" alt="Lumé Beauty Lounge logo" width="52" height="52" />
+        <span class="nav__logo-text">Lumé<small>Beauty Lounge</small></span>
+      </a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#gallery" class="nav__link">Gallery</a></li>
+        <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+        <li><a href="#pricing" class="nav__link">Pricing</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li class="nav__cta-mobile"><a href="#appointment" class="btn btn--primary">Book Appointment</a></li>
+      </ul>
+
+      <a href="#appointment" class="btn btn--primary nav__cta">Book Appointment</a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== Hero ===================== -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <!-- Floating decorative elements -->
+      <span class="hero__float hero__float--1" aria-hidden="true"><i class="fa-solid fa-spa"></i></span>
+      <span class="hero__float hero__float--2" aria-hidden="true"><i class="fa-solid fa-feather"></i></span>
+      <span class="hero__float hero__float--3" aria-hidden="true"><i class="fa-regular fa-gem"></i></span>
+
+      <div class="hero__content container">
+        <p class="hero__eyebrow reveal">✦ Welcome to Lumé Beauty Lounge ✦</p>
+        <h1 class="hero__title reveal">Where Elegance <span>Meets Radiance</span></h1>
+        <p class="hero__desc reveal">Indulge in a sanctuary of luxury beauty and wellness. Our expert specialists craft bespoke experiences that leave you glowing, refreshed, and effortlessly confident.</p>
+        <div class="hero__actions reveal">
+          <a href="#appointment" class="btn btn--primary btn--lg">Book Now</a>
+          <a href="#services" class="btn btn--ghost btn--lg">View Services</a>
+        </div>
+      </div>
+
+      <a href="#services" class="hero__scroll" aria-label="Scroll to services">
+        <span class="hero__mouse"><span></span></span>
+        <span class="hero__scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ===================== Services ===================== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Our Services</p>
+          <h2 class="section__title">Curated Beauty Experiences</h2>
+          <p class="section__lead">From head to toe, our comprehensive treatments are designed to pamper and perfect.</p>
+        </header>
+
+        <div class="services__grid">
+          <article class="service-card reveal"><span class="service-card__icon"><i class="fa-solid fa-scissors"></i></span><h3>Hair Styling</h3><p>Cuts, blowouts and updos tailored to your unique look.</p></article>
+          <article class="service-card reveal"><span class="service-card__icon"><i class="fa-solid fa-palette"></i></span><h3>Hair Coloring</h3><p>Balayage, highlights and vibrant colour by expert colourists.</p></article>
+          <article class="service-card reveal"><span class="service-card__icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span><h3>Makeup</h3><p>Flawless looks for everyday glam, bridal and special events.</p></article>
+          <article class="service-card reveal"><span class="service-card__icon"><i class="fa-solid fa-face-smile"></i></span><h3>Facials</h3><p>Rejuvenating treatments for radiant, healthy-looking skin.</p></article>
+          <article class="service-card reveal"><span class="service-card__icon"><i class="fa-solid fa-hand-sparkles"></i></span><h3>Nails</h3><p>Manicures, pedicures and nail art with premium polishes.</p></article>
+          <article class="service-card reveal"><span class="service-card__icon"><i class="fa-solid fa-eye"></i></span><h3>Eyelash Extensions</h3><p>Fuller, longer lashes with a natural, weightless finish.</p></article>
+          <article class="service-card reveal"><span class="service-card__icon"><i class="fa-solid fa-hands"></i></span><h3>Massage</h3><p>Therapeutic body massage to melt away tension and stress.</p></article>
+          <article class="service-card reveal"><span class="service-card__icon"><i class="fa-solid fa-spa"></i></span><h3>Spa Treatments</h3><p>Holistic rituals that restore balance to body and mind.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== About ===================== -->
+    <section class="section about" id="about">
+      <div class="container about__inner">
+        <div class="about__media reveal">
+          <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=900&q=80" alt="Interior of Lumé Beauty Lounge salon" loading="lazy" />
+          <div class="about__badge glass">
+            <i class="fa-solid fa-award"></i>
+            <div><strong>15+ Years</strong><span>of Excellence</span></div>
+          </div>
+        </div>
+
+        <div class="about__body reveal">
+          <p class="section__eyebrow">About Us</p>
+          <h2 class="section__title">A Sanctuary Crafted for Your Beauty</h2>
+          <p>At Lumé Beauty Lounge, we believe beauty is a personal journey. Since our founding, we have blended artistry, cutting-edge techniques and premium products to deliver experiences that feel as luxurious as they look.</p>
+          <p>Our team of certified specialists is devoted to understanding you — creating personalised treatments in a serene, welcoming space designed for total relaxation.</p>
+
+          <ul class="about__highlights">
+            <li><i class="fa-solid fa-check"></i> Award-winning specialists</li>
+            <li><i class="fa-solid fa-check"></i> Premium, cruelty-free products</li>
+            <li><i class="fa-solid fa-check"></i> Personalised beauty consultations</li>
+            <li><i class="fa-solid fa-check"></i> Tranquil, hygienic environment</li>
+          </ul>
+
+          <div class="stats">
+            <div class="stat"><span class="stat__num" data-count="15">0</span><span class="stat__plus">+</span><p>Years Experience</p></div>
+            <div class="stat"><span class="stat__num" data-count="12000">0</span><span class="stat__plus">+</span><p>Happy Clients</p></div>
+            <div class="stat"><span class="stat__num" data-count="28">0</span><span class="stat__plus">+</span><p>Awards Won</p></div>
+            <div class="stat"><span class="stat__num" data-count="20">0</span><span class="stat__plus">+</span><p>Specialists</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Why Choose Us ===================== -->
+    <section class="section why">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Why Choose Us</p>
+          <h2 class="section__title">The Lumé Difference</h2>
+          <p class="section__lead">Every visit is an experience built on trust, quality and care.</p>
+        </header>
+
+        <div class="why__grid">
+          <article class="feature-card reveal"><span class="feature-card__icon"><i class="fa-solid fa-certificate"></i></span><h3>Certified Professionals</h3><p>Highly trained, licensed experts at your service.</p></article>
+          <article class="feature-card reveal"><span class="feature-card__icon"><i class="fa-solid fa-leaf"></i></span><h3>Premium Products</h3><p>Only the finest, ethically sourced beauty brands.</p></article>
+          <article class="feature-card reveal"><span class="feature-card__icon"><i class="fa-solid fa-couch"></i></span><h3>Relaxing Atmosphere</h3><p>A calming space designed for your comfort.</p></article>
+          <article class="feature-card reveal"><span class="feature-card__icon"><i class="fa-solid fa-tags"></i></span><h3>Affordable Pricing</h3><p>Luxury experiences at transparent, fair prices.</p></article>
+          <article class="feature-card reveal"><span class="feature-card__icon"><i class="fa-solid fa-soap"></i></span><h3>Hygiene Standards</h3><p>Rigorous sanitation for your peace of mind.</p></article>
+          <article class="feature-card reveal"><span class="feature-card__icon"><i class="fa-solid fa-heart"></i></span><h3>Personalized Care</h3><p>Bespoke treatments tailored just for you.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Gallery ===================== -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Gallery</p>
+          <h2 class="section__title">Moments of Beauty</h2>
+          <p class="section__lead">A glimpse into the artistry and ambience of Lumé.</p>
+        </header>
+
+        <div class="gallery__grid" id="gallery-grid">
+          <figure class="gallery__item reveal"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80" alt="Hair styling session" loading="lazy" /><span class="gallery__zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figure>
+          <figure class="gallery__item reveal"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80" alt="Hair washing station" loading="lazy" /><span class="gallery__zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figure>
+          <figure class="gallery__item reveal"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=600&q=80" alt="Elegant makeup look" loading="lazy" /><span class="gallery__zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figure>
+          <figure class="gallery__item reveal"><img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=600&q=80" alt="Manicure and nail art" loading="lazy" /><span class="gallery__zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figure>
+          <figure class="gallery__item reveal"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80" alt="Relaxing spa treatment" loading="lazy" /><span class="gallery__zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figure>
+          <figure class="gallery__item reveal"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=80" alt="Facial skincare treatment" loading="lazy" /><span class="gallery__zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Pricing ===================== -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Pricing</p>
+          <h2 class="section__title">Transparent, Elegant Pricing</h2>
+          <p class="section__lead">Choose the treatment that suits you — no hidden fees, ever.</p>
+        </header>
+
+        <div class="pricing__grid">
+          <article class="price-card reveal">
+            <h3>Signature Hair Styling</h3>
+            <p class="price-card__price">$65<span>/ session</span></p>
+            <p class="price-card__duration"><i class="fa-regular fa-clock"></i> 60 minutes</p>
+            <ul><li>Consultation</li><li>Wash &amp; treatment</li><li>Cut &amp; style</li></ul>
+            <a href="#appointment" class="btn btn--outline">Book</a>
+          </article>
+          <article class="price-card price-card--featured reveal">
+            <span class="price-card__tag">Most Popular</span>
+            <h3>Luxe Facial &amp; Glow</h3>
+            <p class="price-card__price">$120<span>/ session</span></p>
+            <p class="price-card__duration"><i class="fa-regular fa-clock"></i> 90 minutes</p>
+            <ul><li>Deep cleanse</li><li>Custom mask</li><li>Facial massage</li></ul>
+            <a href="#appointment" class="btn btn--primary">Book</a>
+          </article>
+          <article class="price-card reveal">
+            <h3>Full Spa Retreat</h3>
+            <p class="price-card__price">$180<span>/ session</span></p>
+            <p class="price-card__duration"><i class="fa-regular fa-clock"></i> 120 minutes</p>
+            <ul><li>Body massage</li><li>Aromatherapy</li><li>Refreshments</li></ul>
+            <a href="#appointment" class="btn btn--outline">Book</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Testimonials ===================== -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Testimonials</p>
+          <h2 class="section__title">Loved by Our Clients</h2>
+        </header>
+
+        <div class="testi" id="testi">
+          <div class="testi__track" id="testi-track">
+            <article class="testi__slide">
+              <div class="testi__card glass">
+                <div class="testi__stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="testi__quote">"Absolutely the best salon experience I've ever had. The team made me feel like royalty from start to finish."</p>
+                <div class="testi__person"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="Sophia Bennett" loading="lazy" /><div><strong>Sophia Bennett</strong><span>Regular Client</span></div></div>
+              </div>
+            </article>
+            <article class="testi__slide">
+              <div class="testi__card glass">
+                <div class="testi__stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="testi__quote">"My bridal makeup was flawless and lasted all day. I couldn't have asked for a more talented and kind team."</p>
+                <div class="testi__person"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=120&q=80" alt="Amelia Ross" loading="lazy" /><div><strong>Amelia Ross</strong><span>Bride</span></div></div>
+              </div>
+            </article>
+            <article class="testi__slide">
+              <div class="testi__card glass">
+                <div class="testi__stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="testi__quote">"The spa retreat was pure bliss. I left feeling completely renewed. Lumé is my new happy place!"</p>
+                <div class="testi__person"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=80" alt="Isabella Chen" loading="lazy" /><div><strong>Isabella Chen</strong><span>Spa Member</span></div></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="testi__controls">
+            <button class="testi__btn" id="testi-prev" aria-label="Previous testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+            <div class="testi__dots" id="testi-dots" role="tablist" aria-label="Testimonial navigation"></div>
+            <button class="testi__btn" id="testi-next" aria-label="Next testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Team ===================== -->
+    <section class="section team">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Our Team</p>
+          <h2 class="section__title">Meet the Specialists</h2>
+          <p class="section__lead">Passionate artists dedicated to bringing out your best.</p>
+        </header>
+
+        <div class="team__grid">
+          <article class="team-card reveal">
+            <div class="team-card__photo"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=500&q=80" alt="Elena Moreau, Master Stylist" loading="lazy" /><div class="team-card__social"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></div></div>
+            <h3>Elena Moreau</h3><p>Master Stylist</p>
+          </article>
+          <article class="team-card reveal">
+            <div class="team-card__photo"><img src="https://images.unsplash.com/photo-1614289371518-722f2615943d?auto=format&fit=crop&w=500&q=80" alt="Nadia Cole, Lead Makeup Artist" loading="lazy" /><div class="team-card__social"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></div></div>
+            <h3>Nadia Cole</h3><p>Lead Makeup Artist</p>
+          </article>
+          <article class="team-card reveal">
+            <div class="team-card__photo"><img src="https://images.unsplash.com/photo-1595475207225-428b62bda831?auto=format&fit=crop&w=500&q=80" alt="Priya Sharma, Spa Therapist" loading="lazy" /><div class="team-card__social"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></div></div>
+            <h3>Priya Sharma</h3><p>Spa Therapist</p>
+          </article>
+          <article class="team-card reveal">
+            <div class="team-card__photo"><img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=500&q=80" alt="Maya Torres, Nail Artist" loading="lazy" /><div class="team-card__social"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></div></div>
+            <h3>Maya Torres</h3><p>Nail Artist</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Appointment Form ===================== -->
+    <section class="section appointment" id="appointment">
+      <div class="container appointment__inner">
+        <div class="appointment__intro reveal">
+          <p class="section__eyebrow">Book Now</p>
+          <h2 class="section__title">Reserve Your Moment of Luxury</h2>
+          <p>Fill in the form and our team will confirm your appointment within 24 hours. We can't wait to pamper you.</p>
+          <ul class="appointment__perks">
+            <li><i class="fa-solid fa-clock"></i> Flexible scheduling</li>
+            <li><i class="fa-solid fa-gift"></i> First-visit welcome gift</li>
+            <li><i class="fa-solid fa-phone"></i> Personal confirmation call</li>
+          </ul>
+        </div>
+
+        <form class="appointment__form glass reveal" id="booking-form" novalidate>
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+            <small class="field__error" data-error></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+            <small class="field__error" data-error></small>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="+1 555 123 4567" required />
+            <small class="field__error" data-error></small>
+          </div>
+          <div class="field">
+            <label for="service">Service</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option>Hair Styling</option>
+              <option>Hair Coloring</option>
+              <option>Makeup</option>
+              <option>Facials</option>
+              <option>Nails</option>
+              <option>Eyelash Extensions</option>
+              <option>Massage</option>
+              <option>Spa Treatments</option>
+            </select>
+            <small class="field__error" data-error></small>
+          </div>
+          <div class="field">
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" name="date" required />
+            <small class="field__error" data-error></small>
+          </div>
+          <div class="field">
+            <label for="time">Preferred Time</label>
+            <input type="time" id="time" name="time" required />
+            <small class="field__error" data-error></small>
+          </div>
+          <div class="field field--full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell us anything we should know..."></textarea>
+          </div>
+          <div class="field field--full">
+            <button type="submit" class="btn btn--primary btn--lg btn--block">Request Appointment</button>
+            <p class="form__success" id="form-success" role="status" hidden><i class="fa-solid fa-circle-check"></i> Thank you! Your request has been received.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================== Contact ===================== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">Contact</p>
+          <h2 class="section__title">Visit Lumé Beauty Lounge</h2>
+        </header>
+
+        <div class="contact__inner">
+          <div class="contact__info">
+            <div class="contact__item reveal"><span class="contact__icon"><i class="fa-solid fa-location-dot"></i></span><div><strong>Address</strong><p>124 Rosewood Avenue, Beverly Hills, CA 90210</p></div></div>
+            <div class="contact__item reveal"><span class="contact__icon"><i class="fa-solid fa-phone"></i></span><div><strong>Phone</strong><p><a href="tel:+15551234567">+1 (555) 123-4567</a></p></div></div>
+            <div class="contact__item reveal"><span class="contact__icon"><i class="fa-solid fa-envelope"></i></span><div><strong>Email</strong><p><a href="mailto:hello@lumebeauty.com">hello@lumebeauty.com</a></p></div></div>
+            <div class="contact__item reveal"><span class="contact__icon"><i class="fa-regular fa-clock"></i></span><div><strong>Business Hours</strong><p>Mon–Fri: 9am – 8pm<br />Sat–Sun: 10am – 6pm</p></div></div>
+          </div>
+
+          <div class="contact__map reveal">
+            <iframe title="Lumé Beauty Lounge location map" src="https://www.google.com/maps?q=Beverly+Hills,+CA&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Instagram Feed ===================== -->
+    <section class="section insta">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__eyebrow">@lumebeautylounge</p>
+          <h2 class="section__title">Follow Our Journey</h2>
+        </header>
+
+        <div class="insta__grid">
+          <a href="#" class="insta__item reveal"><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=400&q=80" alt="Instagram post" loading="lazy" /><span><i class="fa-brands fa-instagram"></i></span></a>
+          <a href="#" class="insta__item reveal"><img src="https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=400&q=80" alt="Instagram post" loading="lazy" /><span><i class="fa-brands fa-instagram"></i></span></a>
+          <a href="#" class="insta__item reveal"><img src="https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=400&q=80" alt="Instagram post" loading="lazy" /><span><i class="fa-brands fa-instagram"></i></span></a>
+          <a href="#" class="insta__item reveal"><img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=400&q=80" alt="Instagram post" loading="lazy" /><span><i class="fa-brands fa-instagram"></i></span></a>
+          <a href="#" class="insta__item reveal"><img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=400&q=80" alt="Instagram post" loading="lazy" /><span><i class="fa-brands fa-instagram"></i></span></a>
+          <a href="#" class="insta__item reveal"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=400&q=80" alt="Instagram post" loading="lazy" /><span><i class="fa-brands fa-instagram"></i></span></a>
+        </div>
+
+        <div class="insta__cta reveal"><a href="#" class="btn btn--outline"><i class="fa-brands fa-instagram"></i> Follow on Instagram</a></div>
+      </div>
+    </section>
+
+    <!-- ===================== Newsletter ===================== -->
+    <section class="section newsletter">
+      <div class="container">
+        <div class="newsletter__card glass reveal">
+          <div class="newsletter__text">
+            <h2>Join the Lumé Circle</h2>
+            <p>Subscribe for exclusive offers, beauty tips and early access to events.</p>
+          </div>
+          <form class="newsletter__form" id="newsletter-form" novalidate>
+            <input type="email" id="news-email" placeholder="Enter your email" aria-label="Email address" required />
+            <button type="submit" class="btn btn--primary">Subscribe</button>
+          </form>
+          <p class="form__success" id="news-success" role="status" hidden><i class="fa-solid fa-circle-check"></i> You're subscribed!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col">
+        <a href="#home" class="footer__logo"><img src="assets/images/logo.png" alt="Lumé Beauty Lounge logo" width="60" height="60" /><span>Lumé<small>Beauty Lounge</small></span></a>
+        <p>Where elegance meets radiance. Your sanctuary for luxury beauty and wellness.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#contact">Contact</a></li></ul>
+      </div>
+      <div class="footer__col">
+        <h4>Services</h4>
+        <ul><li><a href="#services">Hair Styling</a></li><li><a href="#services">Makeup</a></li><li><a href="#services">Facials</a></li><li><a href="#services">Nails</a></li><li><a href="#services">Spa Treatments</a></li></ul>
+      </div>
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <ul class="footer__contact">
+          <li><i class="fa-solid fa-location-dot"></i> 124 Rosewood Avenue, Beverly Hills, CA</li>
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:+15551234567">+1 (555) 123-4567</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:hello@lumebeauty.com">hello@lumebeauty.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <p>&copy; <span id="year"></span> Lumé Beauty Lounge. All rights reserved.</p>
+      <p>Crafted with <i class="fa-solid fa-heart"></i> for beautiful moments.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+    <button class="lightbox__close" id="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox__nav lightbox__prev" id="lightbox-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+    <img class="lightbox__img" id="lightbox-img" src="" alt="" />
+    <button class="lightbox__nav lightbox__next" id="lightbox-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
